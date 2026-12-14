@@ -1,12 +1,17 @@
-번호,성함 (Full Name),직책 (Role)
-1,AIDEN C MARTIN,매니저
-2,NICODEMUS M O'BRIAN,주방
-3,NATHANIEL R WIGGER,주방
-4,JINU KIM,크루
-5,ANNIE R DECKARD,크루
-6,NATHAN L CHAPMAN,크루
-7,JIHYUN LEE,주방
-8,EMMA Y JIANG,크루
-9,HAYDEN J RICE,크루
-10,CAROLYN D HOFFMEYER,크루
-11,CARTER R SMITH,크루
+ID,이름,역할,포지션·메모,시급 (Hourly Rate),전화번호,상태
+tk,TK,매니저,Boss,,,재직 (Active)
+woong,Woong,매니저,Owner,,,재직 (Active)
+maddy,Maddy,주방,employer,,+17658229288,재직 (Active)
+ellie,Ellie,주방,employer,,+17654042242,재직 (Active)
+nate,Nate,홀,employer,,+13177946990,재직 (Active)
+david,David,주방 ,employer,,+16122453444,재직 (Active)
+camille,Camille,"주방,홀",employer,,+17654260399,재직 (Active)
+spencer,Spencer,주방,employer,,+13019103377,재직 (Active)
+cady,Cady,Hall,employer,,+18083218998,재직 (Active)
+kyung,Kyung,Hall,employer,,17657010985,재직 (Active)
+samuel,Samuel,kitchen,employer,,7654095247,재직 (Active)
+ale,Ale,hall,employer,,,재직 (Active)
+zach,Zach,hall,employer,,,재직 (Active)
+Jinu Kim,Jinu Kim,hall,employer,,12243827480,
+Aiden,Aiden Martin,Air Force,Air Force,,17655089189,
+Akemi,Akemi ,Hall,employer,,,

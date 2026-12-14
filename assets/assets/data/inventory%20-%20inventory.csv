@@ -1,99 +1,110 @@
-Items,vendor,Items,vendor,Itmes,vendor,Items ,vendor,items,vendor,item ,vendor
-bubble tea cups,webstaurant,lemonade mix,us food,bottle of water,sam's club,ube,amazon,toilet paper,cintas,chicken sausage,pay 4 less
-bubble tea lids,webstaurant,ketchup small,us food,coke,sam's club,OIL FILTER PAER,amazon,kitchen tower,cintas,plant based sausage,pay 4 less
-boba straws,webstaurant,mustard small,us food,diet coke,sam's club,UBE CONCENTRATE,amazon,,,,
-woolong tea,webstaurant,ranch,us food,coke zero,sam's club,,,,,,
-black sesame powder,webstaurant,pink lemonade powder,us food,sprite,sam's club,,,,,,
-matcha powder,webstaurant,lemonade powder,us food,bacon chips,sam's club,,,,,,
-mango syrup,webstaurant,ketchup(big bag),us food,honey,sam's club,,,,,,
-blueberry syrup,webstaurant,alfredo sauce,us food,doritos ,sam's club,,,,,,
-strawberry syrup,webstaurant,sweet chili,us food,2 oz container lids,sam's club,,,,,,
-kiwi syrup,webstaurant,condenced milk,us food,2 oz container,sam's club,,,,,,
-woolong tea,webstaurant,sweet chili,us food,water cup ,sam's club,,,,,,
-macha powder,webstaurant,ranch,us food,lemon,sam's club,,,,,,
-brown sugar syrup,webstaurant,buffalo sauce,us food,plastic forks,sam's club,,,,,,
-cane sugar syrup,webstaurant,mustard,us food,plastic kinfes,sam's club,,,,,,
-pickle,webstaurant,mango habanero,us food,nutella,sam's club,,,,,,
-strawberry syrup,webstaurant,relish,us food,cheese sauce,sam's club,,,,,,
-blueberry syrup,webstaurant,FROZEN FRENCH FRIES,us food,oreos,sam's club,,,,,,
-kiwi syrup,webstaurant,FROZEN SWEET POTATOES,us food,lemon juice,sam's club,,,,,,
-mango syrup,webstaurant,LIQUID EGG,us food,lemons,sam's club,,,,,,
-boba,webstaurant,BUTTER MILK RANCH,us food,plastic water cups,sam's club,,,,,,
-bubble tea cup,webstaurant,KETCHUP BIG PACKAGE,us food,crispy fried onions,sam's club,,,,,,
-bubble tea lids,webstaurant,KETCHUP SMALL PACK,us food,napkins,sam's club,,,,,,
-vanila syrup,webstaurant,BUFFALO RANCH SAUCE,us food,receipt paper.,sam's club,,,,,,
-woolong tea,webstaurant,PINK LEMONADE POWDER,us food,sanitizer,sam's club,,,,,,
-grease paper,webstaurant,LEMONADE POWDER,us food,parmeasan cheese powder,sam's club,,,,,,
-macaroni,webstaurant,condense milk,us food,plastic bag(customers),sam's club,,,,,,
-giardineira,webstaurant,yeast,us food,,,,,,,,
-drink cup carriers,webstaurant,relish,us food,,,,,,,,
-,,black big bag,us food,,,,,,,,
-,,fresh parmesan cheese ,us food,,,,,,,,
-,,butter milk ranch,us food,,,,,,,,
-,,"mustard big ,small",us food,,,,,,,,
-,,coleslaw sauce,us food,,,,,,,,
-,,fryes oil,us food,,,,,,,,
-,,white sugar.,us food,,,,,,,,
-,,panko,us food,,,,,,,,
-,,all purpose flour,us food,,,,,,,,
-,,pizza flour,us food,,,,,,,,
-,,marinara,us food,,,,,,,,
-,,bbq sauce,us food,,,,,,,,
-,,platic bag (big white),us food,,,,,,,,
-,,plastic bag (big black),us food,,,,,,,,
-,,plastic bag (medium wihite),us food,,,,,,,,
-,,fresh parmesan cheese ,us food,,,,,,,,
-,,,,,,,,,,,
-,,,,,,,,,,,
-,,,,,,,,,,,
-,,,,,,,,,,,
-,,,,,,,,,,,
-,,,,,,,,,,,
-,,,,,,,,,,,
-,,,,,,,,,,,
-,,,,,,,,,,,
-,,,,,,,,,,,
-,,,,,,,,,,,
-,,,,,,,,,,,
-,,,,,,,,,,,
-,,,,,,,,,,,
-,,,,,,,,,,,
-,,,,,,,,,,,
-,,,,,,,,,,,
-,,,,,,,,,,,
-,,,,,,,,,,,
-,,,,,,,,,,,
-,,,,,,,,,,,
-,,,,,,,,,,,
-,,,,,,,,,,,
-,,,,,,,,,,,
-plastic trays,,,,,,,,,,,
-mattress,cintas,,,,,,,,,,
-,,,,,,,,,,,
-,,,,,,,,,,,
-,,,,,,,,,,,
-,,,,,,,,,,,
-,,,,,,,,,,,
-,,,,,,,,,,,
-,,,,,,,,,,,
-,,,,,,,,,,,
-,,,,,,,,,,,
-,,,,,,,,,,,
-,,,,,,,,,,,
-,,,,,,,,,,,
-,,,,,,,,,,,
-,,,,,,,,,,,
-,,,,,,,,,,,
-,,,,,,,,,,,
-,,,,,,,,,,,
-,,,,,,,,,,,
-,,,,,,,,,,,
-,,,,,,,,,,,
-,,,,,,,,,,,
-,,,,,,,,,,,
-,,,,,,,,,,,
-,,,,,,,,,,,
-,,,,,,,,,,,
-cheddar cheese,sam's club,,,,,,,,,,
-chilli sauce,us food,,,,,,,,,,
-chicken tenderloin,us food,,,,,,,,,,
+품목 ID,품명 (한국어),Name (English),구분 (주방/홀·음료),카테고리,사진 구역 (Photo Zone),구매처 (Vendor),발주 루트,단위,Par / Min,메모 (Notes)
+prep-chix-breading,치킨 브레딩,Chicken breading,주방,프렙 · 자체 제조,프렙 테이블,자체 제조,매장 프렙 (자체 제조),,,튀김가루 1.7kg + 감자전분 1kg + MSG소금 5Tbsp + 내셔빌 1봉(3.5oz) + 물 3L + 계란 1개
+prep-soy-sauce,간장 소스,Soy sauce base,주방,프렙 · 자체 제조,프렙 테이블,자체 제조,매장 프렙 (자체 제조),,,간장 1L + 물 1L + 설탕 2kg (1:1:2)
+prep-kuma-sauce,쿠마 소스,Kuma sauce,주방,프렙 · 자체 제조,프렙 테이블,자체 제조,매장 프렙 (자체 제조),,,마요네즈 2 + 허니머스터드 1 + 내셔빌 파우더 500g
+prep-spicy-mayo,스파이시 마요,Spicy mayo,주방,프렙 · 자체 제조,프렙 테이블,자체 제조,매장 프렙 (자체 제조),,,마요네즈 2 + 스리라차 2 + 설탕 2kg
+prep-matcha-base,말차 베이스,Matcha base,홀·음료,프렙 · 베이스,프렙 테이블,자체 제조,매장 프렙 (자체 제조),L,,말차 가루 300g + 물 1.2L + 사탕수수 시럽 900ml
+prep-taro-base,타로 베이스,Taro base,홀·음료,프렙 · 베이스,프렙 테이블,자체 제조,매장 프렙 (자체 제조),L,,타로 가루 45g + 물 1L + 설탕 1kg
+prep-oolong-base,우롱차 베이스,Oolong tea base,홀·음료,프렙 · 베이스,프렙 테이블,자체 제조,매장 프렙 (자체 제조),L,,"물 8L + 우롱 찻잎 50g, 10분 우림"
+lemonade-base,레모네이드 과일 베이스 4종,Lemonade fruit base (4 kinds),홀·음료,레모네이드 베이스,프렙 테이블,자체 제조,매장 프렙 (자체 제조),통,,블루베리 · 키위 · 망고 · 딸기 (홀 프렙). 원본 4줄을 한 줄로 묶음
+corn-dog-dough,핫도그 반죽,Corn dog dough,주방,한국식 핫도그,프렙 테이블,자체 제조,매장 프렙 (자체 제조),,,제조법은 '키친 레시피' 탭 반죽 항목
+mac-n-cheese,맥앤치즈,Mac n cheese,주방,치킨,프렙 테이블,자체 제조,매장 프렙 (자체 제조),,,재료·제조법은 '키친 레시피' 탭
+fruity-pebble,프루티 페블,Fruity Pebble,주방,주방 프렙,프렙 테이블,Sam's Club,2일마다 직접 장보기 (샘스·GFS),,,프루티 페블 토핑 · 구매처 확인
+ramen-crunch,라면 크런치,Ramen crunch,주방,주방 프렙,프렙 테이블,Pay 4 Less,2일마다 직접 장보기 (샘스·GFS),,,라멘 튀김 토핑 · 구매처 확인
+rice,밥,Rice,주방,주방 프렙,프렙 테이블,Pay 4 Less,2일마다 직접 장보기 (샘스·GFS),,,구매처 확인
+beef-sausage,소고기 소시지,Beef sausage,주방,한국식 핫도그,워크인 냉장고,Pay 4 Less,2일마다 직접 장보기 (샘스·GFS),,,
+chicken-sausage,치킨 소시지,Chicken sausage,주방,한국식 핫도그,워크인 냉장고,Pay 4 Less,2일마다 직접 장보기 (샘스·GFS),,,
+mozzarella,모차렐라,Mozzarella (whole),주방,한국식 핫도그,워크인 냉장고,Sam's Club,2일마다 직접 장보기 (샘스·GFS),,,하프하프(반 소고기·반 모차렐라)용
+plant-based-sausage,플랜트 베이스드,Plant based sausage,주방,한국식 핫도그,워크인 냉장고,Pay 4 Less,2일마다 직접 장보기 (샘스·GFS),,,
+bun,치킨 번,Bun,주방,치킨,워크인 냉장고,WebstaurantStore,수시 오더 (웹·기타),,,
+cheddar-cheese,"체다 치즈, 슈레드",Cheddar cheese,주방,치킨,워크인 냉장고,Sam's Club,2일마다 직접 장보기 (샘스·GFS),,,
+chicken-tenderloin,치킨 텐더,Chicken tenderloin,주방,치킨,워크인 냉장고,US Foods,주 1회 온라인 (USF·시스코),,,원본 표기 'tederoin / chicken tederloin'
+coleslaw-salad,콜슬로 샐러드,Coleslaw salad,주방,치킨,워크인 냉장고,Sam's Club,2일마다 직접 장보기 (샘스·GFS),,,실물 확인 필요
+liquid-butter,액체 버터,Liquid butter,주방,치킨,워크인 냉장고,US Foods,주 1회 온라인 (USF·시스코),,,내슈빌 핫 담금용
+pickle,피클,Pickle,주방,치킨,워크인 냉장고,WebstaurantStore,수시 오더 (웹·기타),,,원본 표기 'pickled'
+all-purpose-flour,중력분,All purpose flour,주방,반죽·건식 재료,건조 창고,US Foods,주 1회 온라인 (USF·시스코),,,반죽 750g
+corn-dog-sticks,핫도그 막대,Corn dog sticks,주방,반죽·건식 재료,건조 창고,GFS,2일마다 직접 장보기 (샘스·GFS),,,실물 확인 후 확정 (웹스토랑/GFS)
+frozen-french-fries,냉동 감자튀김,Frozen french fries,주방,반죽·건식 재료,건조 창고,US Foods,주 1회 온라인 (USF·시스코),,,
+frozen-sweet-potatoes,냉동 고구마,Frozen sweet potatoes,주방,반죽·건식 재료,건조 창고,US Foods,주 1회 온라인 (USF·시스코),,,
+fryer-oil,튀김유,Fryer oil,주방,반죽·건식 재료,튀김기·주방,US Foods,주 1회 온라인 (USF·시스코),,,원본 표기 'fryes oil'
+hot-dog-mix,핫도그 믹스,Hot dog mix,주방,반죽·건식 재료,건조 창고,시카고,수시 오더 (웹·기타),,,반죽 1봉지 / 물 2.75L · 실물 확인 필요
+liquid-egg,액체 계란,Liquid egg,주방,반죽·건식 재료,건조 창고,US Foods,주 1회 온라인 (USF·시스코),,,치킨 브레딩 계란 1개분
+msg-salt,MSG 소금,MSG salt,주방,반죽·건식 재료,건조 창고,Pay 4 Less,2일마다 직접 장보기 (샘스·GFS),,,치킨 브레딩 5Tbsp
+macaroni,마카로니,Macaroni,주방,반죽·건식 재료,건조 창고,WebstaurantStore,수시 오더 (웹·기타),,,맥앤치즈 200g
+nashville-powder,내슈빌 파우더,Nashville powder,주방,반죽·건식 재료,프렙 테이블,자체 제조,매장 프렙 (자체 제조),,,"치킨 브레딩 1봉지(3.5oz), 쿠마 소스 500g · 실물 확인 필요"
+panko,빵가루 (판코),Panko,주방,반죽·건식 재료,건조 창고,US Foods,주 1회 온라인 (USF·시스코),,,
+pizza-flour,피자 가루,Pizza flour,주방,반죽·건식 재료,건조 창고,US Foods,주 1회 온라인 (USF·시스코),,,반죽 750g
+potato-starch,감자 전분,Potato starch,주방,반죽·건식 재료,건조 창고,Pay 4 Less,2일마다 직접 장보기 (샘스·GFS),,,치킨 브레딩 1kg
+rice-flour,쌀가루,Rice flour,주방,반죽·건식 재료,건조 창고,Pay 4 Less,2일마다 직접 장보기 (샘스·GFS),,,반죽 200g
+tempura,튀김가루,Tempura,주방,반죽·건식 재료,건조 창고,GFS,2일마다 직접 장보기 (샘스·GFS),,,치킨 브레딩 1.7kg · GFS 라파엣 Gordon Choice Tempura Batter Mix 5 lb (#528219) $13.79/박스 (2026-12-04 확인)
+white-sugar,설탕 · 사탕수수,Sugar,주방,반죽·건식 재료,건조 창고,US Foods,주 1회 온라인 (USF·시스코),,,"반죽 150g, 간장 소스 2kg, 스파이시 마요 · 원본 'cane sugar' 병합"
+yeast,이스트,Yeast,주방,반죽·건식 재료,건조 창고,US Foods,주 1회 온라인 (USF·시스코),,,반죽 8g
+syrup-set,시럽 7종 세트,Syrup set (7 kinds),홀·음료,시럽,건조 창고,WebstaurantStore,수시 오더 (웹·기타),,,블루베리 · 브라운슈가 · 케인슈가 · 키위 · 망고 · 딸기 · 바닐라 (한 번에 주문)
+black-sesame-powder,흑임자 가루,Black sesame powder,홀·음료,차·파우더,건조 창고,WebstaurantStore,수시 오더 (웹·기타),,,흑임자 밀크티
+lemonade-powder,레모네이드 파우더 (레몬·핑크),Lemonade powder (lemon/pink),홀·음료,차·파우더,건조 창고,US Foods,주 1회 온라인 (USF·시스코),,,레모네이드 베이스 믹스 · 핑크 병합
+matcha-powder,말차 가루,Matcha powder,홀·음료,차·파우더,건조 창고,WebstaurantStore,수시 오더 (웹·기타),,,말차 베이스 300g. 원본 표기 'macha powder'
+oreo,오레오,Oreo,홀·음료,차·파우더,건조 창고,Sam's Club,2일마다 직접 장보기 (샘스·GFS),,,음료 스테이션: 오레오 크럼블
+taro-concentrate,타로 농축,Taro concentrate,홀·음료,차·파우더,건조 창고,WebstaurantStore,수시 오더 (웹·기타),kg,,타로 베이스·타로 밀크티·홀 프렙
+ube-concentrate,우베 농축액,Ube concentrate,홀·음료,차·파우더,건조 창고,Amazon,수시 오더 (웹·기타),kg,,원본 표기 'ube / UBE CONCENTRATE'
+woolong-tea-leaf,우롱 찻잎,Woolong tea leaf,홀·음료,차·파우더,건조 창고,WebstaurantStore,수시 오더 (웹·기타),,,"우롱차 베이스: 물 8L에 50g, 10분"
+boba,타피오카,Boba,홀·음료,보바,건조 창고,WebstaurantStore,수시 오더 (웹·기타),kg,,음료 스테이션·홀 프렙. 원본 표기 'boba / tapioca'
+frozen-berry,블루베리·딸기,Frozen berries,홀·음료,냉동과일·과일,워크인 냉장고,Sam's Club,2일마다 직접 장보기 (샘스·GFS),봉지,,음료 스테이션·홀 프렙 · 원본 2줄 병합
+frozen-tropical,망고·키위,Frozen tropical,홀·음료,냉동과일·과일,워크인 냉장고,Sam's Club,2일마다 직접 장보기 (샘스·GFS),봉지,,음료 스테이션·홀 프렙 · 원본 2줄 병합
+lemon,레몬,Lemon,홀·음료,냉동과일·과일,워크인 냉장고,Sam's Club,2일마다 직접 장보기 (샘스·GFS),,,원본에 'lemon'과 'lemons' 두 줄로 표기
+coke,콜라·제로·스프라이트·생수,Soda & water,홀·음료,유제품·음료,워크인 냉장고,Sam's Club,2일마다 직접 장보기 (샘스·GFS),,,콜라 · 코크제로 · 다이어트콜라 · 스프라이트 · 생수 (한 번에 구매)
+brown-sugar-powder,흑설탕,Brown sugar powder,홀·음료,유제품·음료,워크인 냉장고,Pay 4 Less,2일마다 직접 장보기 (샘스·GFS),,,보바에 흑설탕 2큰술
+condensed-milk,연유,Condensed milk,홀·음료,유제품·음료,워크인 냉장고,US Foods,주 1회 온라인 (USF·시스코),통,,치즈링 토핑·홀 프렙. 원본 표기 'condenced milk / condense milk'
+honey,꿀,Honey,홀·음료,유제품·음료,워크인 냉장고,Sam's Club,2일마다 직접 장보기 (샘스·GFS),,,흑임자 30g
+lemon-juice,레몬 주스,Lemon juice,홀·음료,유제품·음료,워크인 냉장고,Sam's Club,2일마다 직접 장보기 (샘스·GFS),,,레모네이드 베이스 24oz
+milk,우유,Milk,홀·음료,유제품·음료,워크인 냉장고,Sam's Club,2일마다 직접 장보기 (샘스·GFS),L,,음료 스테이션·홀 프렙
+2oz-container-lids,2oz 컵 + 뚜껑,2oz container + lids,주방,소모품·비품,건조 창고,Sam's Club,2일마다 직접 장보기 (샘스·GFS),,,원본 표기 '2 oz container / 2 oz container lids'
+boba-straws,보바 빨대,Boba straws,주방,소모품·비품,건조 창고,WebstaurantStore,수시 오더 (웹·기타),,,
+broom,빗자루,Broom,주방,소모품·비품,건조 창고,Sam's Club,2일마다 직접 장보기 (샘스·GFS),,,
+bubble-tea-cups,컵·리드,Bubble tea cups + lids,주방,소모품·비품,건조 창고,WebstaurantStore,수시 오더 (웹·기타),,,컵과 리드를 한 줄로 묶음
+drink-cup-carriers,컵 캐리어,Drink cup carriers,주방,소모품·비품,건조 창고,WebstaurantStore,수시 오더 (웹·기타),,,
+grease-paper,기름종이,Grease paper,주방,소모품·비품,건조 창고,WebstaurantStore,수시 오더 (웹·기타),,,
+kitchen-towel,키친타월,Kitchen towel,주방,소모품·비품,건조 창고,Cintas,수시 오더 (웹·기타),,,원본 표기 'kitchen tower'
+mop,대걸레,Mop,주방,소모품·비품,건조 창고,Sam's Club,2일마다 직접 장보기 (샘스·GFS),,,
+napkins,냅킨,Napkins,주방,소모품·비품,건조 창고,Sam's Club,2일마다 직접 장보기 (샘스·GFS),,,
+oil-filter-paper,오일 필터지,Oil filter paper,주방,소모품·비품,튀김기·주방,Amazon,수시 오더 (웹·기타),,,원본 표기 'OIL FILTER PAER'
+plastic-bag,업소용 봉투,Plastic bag,주방,소모품·비품,건조 창고,US Foods,주 1회 온라인 (USF·시스코),,,대형 검정 · 대형 흰색 · 중형 흰색
+plastic-bag-customer,손님용 봉투,Plastic bag,주방,소모품·비품,건조 창고,Sam's Club,2일마다 직접 장보기 (샘스·GFS),,,원본 표기 'plastic bag(customers)'
+utensils,포크·나이프,Plastic utensils,주방,소모품·비품,건조 창고,Sam's Club,2일마다 직접 장보기 (샘스·GFS),,,포크·나이프 한 줄로 묶음
+plastic-trays,플라스틱 트레이,Plastic trays,주방,소모품·비품,건조 창고,WebstaurantStore,수시 오더 (웹·기타),,,
+rags,걸레,Rags,주방,소모품·비품,건조 창고,WebstaurantStore,수시 오더 (웹·기타),,,
+receipt-paper,영수증 용지,Receipt paper,주방,소모품·비품,건조 창고,Sam's Club,2일마다 직접 장보기 (샘스·GFS),,,
+sanitizer,소독제,Sanitizer,주방,소모품·비품,튀김기·주방,Sam's Club,2일마다 직접 장보기 (샘스·GFS),,,
+toilet-paper,화장지,Toilet paper,주방,소모품·비품,튀김기·주방,Cintas,수시 오더 (웹·기타),,,
+water-cup,물컵,Water cup,주방,소모품·비품,건조 창고,Sam's Club,2일마다 직접 장보기 (샘스·GFS),,,원본 표기 'water cup / plastic water cups'
+cheddar-cheese-sauce,체다 치즈 소스,Cheddar cheese sauce,주방,치즈 소스,워크인 냉장고,Sam's Club,2일마다 직접 장보기 (샘스·GFS),,,토핑 스테이션·칠리 치즈·치킨. Kitchen 시트 원본 표기 'liquid cheddar'
+cheese-sauce,치즈 소스,Cheese sauce,주방,치즈 소스,워크인 냉장고,Sam's Club,2일마다 직접 장보기 (샘스·GFS),,,맥앤치즈·홀 프렙
+buttermilk-ranch,버터밀크 랜치,Buttermilk ranch,주방,사이드 소스,프렙 테이블,US Foods,주 1회 온라인 (USF·시스코),,,사이드 소스. 원본 표기 'BUTTER MILK RANCH / butter milk ranch'
+honey-mustard,허니 머스터드,Honey mustard,주방,사이드 소스,프렙 테이블,자체 제조,매장 프렙 (자체 제조),,,사이드 소스·병 소스·토핑 스테이션. 원본 표기 'honey mustard sacue'
+ranch,랜치,Ranch,주방,사이드 소스,프렙 테이블,US Foods,주 1회 온라인 (USF·시스코),,,사이드 소스·병 소스·토핑 스테이션
+sweet-chili-sauce,스위트 칠리 소스,Sweet chili sauce,주방,사이드 소스,프렙 테이블,US Foods,주 1회 온라인 (USF·시스코),,,사이드 소스·치킨. 원본 표기 'sweet chilli sauce'
+alfredo-sauce,알프레도 소스,Alfredo sauce,주방,병 소스,워크인 냉장고,US Foods,주 1회 온라인 (USF·시스코),,,베이컨 알프레도·BBQ 어니언 칩스
+bbq-sauce,BBQ 소스,BBQ sauce,주방,병 소스,워크인 냉장고,US Foods,주 1회 온라인 (USF·시스코),,,병 소스·하와이안·BBQ 어니언 칩스
+buffalo-sauce,버팔로 소스,Buffalo hot sauce,주방,병 소스,워크인 냉장고,US Foods,주 1회 온라인 (USF·시스코),,,병 소스·버팔로 랜치. 원본 표기 'buffalo sauce / buffalo hot sauce'
+chilli-sauce,칠리 소스,Chilli sauce,주방,병 소스,워크인 냉장고,US Foods,주 1회 온라인 (USF·시스코),,,칠리 치즈 토핑·치킨
+hot-honey,핫 허니,Hot honey,주방,병 소스,프렙 테이블,자체 제조,매장 프렙 (자체 제조),,,토핑 스테이션·홀 프렙
+ketchup,케첩,Ketchup,주방,병 소스,워크인 냉장고,US Foods,주 1회 온라인 (USF·시스코),,,병 소스·사이드. 샘스클럽에도 있음. 원본 표기 'ketchup big package / ketchup small'
+mango-habanero-sauce,망고 하바네로 소스,Mango habanero sauce,주방,병 소스,워크인 냉장고,US Foods,주 1회 온라인 (USF·시스코),,,병 소스·망고 하바네로 토핑
+marinara-sauce,마리나라 소스,Marinara sauce,주방,병 소스,워크인 냉장고,US Foods,주 1회 온라인 (USF·시스코),,,스파게티 토핑·토핑 스테이션. 투고용은 3oz 컵에 소분
+mustard,머스터드,Mustard,주방,병 소스,워크인 냉장고,US Foods,주 1회 온라인 (USF·시스코),,,"병 소스·사이드. 원본 표기 'mustard big,small'"
+nutella,누텔라,Nutella,주방,병 소스,워크인 냉장고,Sam's Club,2일마다 직접 장보기 (샘스·GFS),,,병 소스·누텔라 바나나 토핑
+parmesan-garlic-sauce,파르메산 갈릭,Parmesan garlic sauce,주방,병 소스,워크인 냉장고,US Foods,주 1회 온라인 (USF·시스코),,,병 소스·파르메산 갈릭 토핑. 원본 표기 'parmarsen sauce'
+sriracha-aioli,스리라차 아이올리,Sriracha aioli,주방,병 소스,프렙 테이블,자체 제조,매장 프렙 (자체 제조),,,스파이시 마요 원료. Kitchen 시트 원본 표기 'sriracha alioli'
+yogurt-sauce,요거트 소스,Yogurt sauce,주방,병 소스,프렙 테이블,자체 제조,매장 프렙 (자체 제조),,,Kitchen 시트 'kitchen prep' 항목
+bacon-bits,베이컨 비트,Bacon bits,주방,토핑 재료,프렙 테이블,Sam's Club,2일마다 직접 장보기 (샘스·GFS),,,베이컨 알프레도. 원본 표기 'bacon chips / chopped bacon'
+black-pepper,후추,Black pepper,주방,토핑 재료,프렙 테이블,Sam's Club,2일마다 직접 장보기 (샘스·GFS),,,홀 프렙
+cheeseling-powder,치즈링 파우더,Cheeseling powder,주방,토핑 재료,프렙 테이블,Sam's Club,2일마다 직접 장보기 (샘스·GFS),,,치즈링 토핑·홀 프렙
+cheetos,갈아서 사용,Hot Cheetos,주방,토핑 재료,프렙 테이블,Sam's Club,2일마다 직접 장보기 (샘스·GFS),,,핫 치토스 토핑(No.8). 갈아서 뿌림. 원본 표기 'grinded hot cheetos'
+coleslaw-sauce,콜슬로 소스,Coleslaw sauce,주방,토핑 재료,프렙 테이블,US Foods,주 1회 온라인 (USF·시스코),,,치킨 콜슬로
+crispy-fried-onions,튀긴 양파,Crispy fried onions,주방,토핑 재료,프렙 테이블,Sam's Club,2일마다 직접 장보기 (샘스·GFS),,,BBQ 어니언 칩스
+doritos,갈아서 사용,Sweet Chili Doritos,주방,토핑 재료,프렙 테이블,Sam's Club,2일마다 직접 장보기 (샘스·GFS),,,스위트 칠리 도리토스 토핑(No.9). 갈아서 뿌림. 원본 표기 'grinded doritos'
+dried-banana,말린 바나나,Dried banana,주방,토핑 재료,프렙 테이블,Sam's Club,2일마다 직접 장보기 (샘스·GFS),,,누텔라 바나나 토핑. 원본 표기 'banana chips / dried banana'
+fresh-parmesan,생 파르메산,Fresh parmesan cheese,주방,토핑 재료,프렙 테이블,US Foods,주 1회 온라인 (USF·시스코),,,"스파게티 토핑·홀 프렙(시트4: parmesean cheese, 통)"
+giardiniera,지아르디니에라,Giardiniera,주방,토핑 재료,프렙 테이블,WebstaurantStore,수시 오더 (웹·기타),,,버팔로 랜치 사이드. 원본 표기 'giardinera / giardineira'
+parmesan-powder,파르메산 파우더,Parmesan cheese powder,주방,토핑 재료,프렙 테이블,Sam's Club,2일마다 직접 장보기 (샘스·GFS),,,파르메산 치즈 토핑. 원본 표기 'parmeasan cheese powder / parmersan powder'
+parsley,파슬리,Parsley,주방,토핑 재료,프렙 테이블,Sam's Club,2일마다 직접 장보기 (샘스·GFS),,,홀 프렙
+relish,렐리시,Relish,주방,토핑 재료,프렙 테이블,US Foods,주 1회 온라인 (USF·시스코),,,아메리칸 클래식 사이드
